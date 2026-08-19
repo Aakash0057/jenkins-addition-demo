@@ -1,6 +1,6 @@
-a = 10
+a = 30
 b = 20
-result = a + b
+result = a - b
 print("First Number:", a)
 print("Second Number:", b)
-print("Sum:", result)
+print("Difference:", result)
